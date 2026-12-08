@@ -143,3 +143,7 @@
   <p>Please do not send nomination submissions through Atabook. All nominations must be submitted through the appropriate Strawpage gimmicks!</p>
 
 </details>
+
+<a href="https://ptcsupport.atabook.org/">
+  <img src="https://img.shields.io/badge/PTC_SUPPORT-800020?style=for-the-badge" alt="PTC Support">
+</a>
