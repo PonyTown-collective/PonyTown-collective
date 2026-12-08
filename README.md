@@ -147,3 +147,8 @@
 <a href="https://ptcsupport.atabook.org/">
   <img src="https://img.shields.io/badge/PTC_SUPPORT-800020?style=for-the-badge" alt="PTC Support">
 </a>
+
+<a href="https://nominationsptc.straw.page/">
+  <img src="https://img.shields.io/badge/NOMINATE_SOMEONE!-800020?style=for-the-badge" alt="Nominate Someone!">
+</a>
+
