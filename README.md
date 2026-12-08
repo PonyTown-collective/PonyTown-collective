@@ -11,3 +11,101 @@
     </tr>
   </table>
 </div>
+<details>
+  <summary>
+    <img src="https://img.shields.io/badge/ABOUT-8B4545?style=for-the-badge" alt="ABOUT">
+  </summary>
+
+  <p>
+    Pony Town Collective is a community nominations project
+    dedicated to nominating,recognising and discovering players, creativity and contributions
+    throughout Pony Town!
+  </p>
+</details>
+
+<details>
+  <summary>
+    <img src="https://img.shields.io/badge/CATEGORIES-800020?style=for-the-badge" alt="Categories">
+  </summary>
+
+<br>
+
+<p>
+  <img src="https://github.com/user-attachments/assets/13530db1-ce64-442a-920e-a1dfff6d7feb" width="30" alt="">
+  <img src="https://img.shields.io/badge/FICTIONKINS-F04444?style=flat&labelColor=F04444&color=F04444">
+</p>
+
+<p>
+  <img src="https://github.com/user-attachments/assets/8957e1b9-cdca-490e-9872-37a5f496d1c6" width="30" alt="">
+  <img src="https://img.shields.io/badge/BUILDERS_OF_PT-F5A623?style=flat&labelColor=F5A623&color=F5A623">
+</p>
+
+<p>
+  <img src="https://github.com/user-attachments/assets/09d1c303-e4e5-4aa0-a5a5-9a0aa87081f3" width="30" alt="">
+  <img src="https://img.shields.io/badge/FRIENDLIEST_PLAYER-F5E642?style=flat&labelColor=F5E642&color=F5E642">
+</p>
+
+<p>
+  <img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt="">
+  <img src="https://img.shields.io/badge/BEST_COUPLE-B7ED83?style=flat&labelColor=B7ED83&color=B7ED83">
+</p>
+
+<p>
+  <img src="https://github.com/user-attachments/assets/857c4178-62d7-4cd0-8027-a06cfb64acd0" width="30" alt="">
+  <img src="https://img.shields.io/badge/MOST_RECOGNISED_PLAYER-43D66B?style=flat&labelColor=43D66B&color=43D66B">
+</p>
+
+<p>
+  <img src="https://github.com/user-attachments/assets/839bd2cc-3d1c-4da6-af64-815f1228464d" width="30" alt="">
+  <img src="https://img.shields.io/badge/BEST_DUO-79C9EF?style=flat&labelColor=79C9EF&color=79C9EF">
+</p>
+
+<p>
+  <img src="https://github.com/user-attachments/assets/69290e2b-4ac1-4568-a95a-e9391ac48321" width="30" alt="">
+  <img src="https://img.shields.io/badge/CHARACTERS-C9A7E8?style=flat&labelColor=C9A7E8&color=C9A7E8">
+</p>
+
+<p>
+  <img src="https://github.com/user-attachments/assets/309fb1e5-663c-4777-aac1-b2d720d90549" width="30" alt="">
+  <img src="https://img.shields.io/badge/PRETTIEST_PONY-E84393?style=flat&labelColor=E84393&color=E84393">
+</p>
+</details>
+
+
+
+  
+
+ <details>
+  <summary>
+    <img src="https://img.shields.io/badge/HOW_TO_NOMINATE-800020?style=for-the-badge" alt="How to Nominate">
+  </summary>
+
+  <br>
+
+  Want to nominate someone? Simply follow the prompt provided for each category and submit your nomination through the corresponding Strawpage gimmick!
+
+</details>
+
+<details>
+  <summary>
+    <img src="https://img.shields.io/badge/GUIDELINES-F04444?style=for-the-badge" alt="Guidelines">
+  </summary>
+
+  <br>
+
+  <p><strong>1. No spamming.</strong> Please don't repeatedly nominate the same person if they haven't been added.</p>
+
+  <p><strong>2. Check the directory first.</strong> If your nomination hasn't appeared, check whether the character, yumeship or fict is already taken.</p>
+
+  <p><strong>3. Respect privacy.</strong> Do not share anyone's personal information.</p>
+
+  <p><strong>4. Not a competition.</strong> PTC is about recognition and appreciation, not competing for popularity.</p>
+
+  <p><strong>5. Be respectful.</strong> Don't harass, insult or be rude to nominees or other members.</p>
+
+  <p><strong>6. Respect boundaries.</strong> Don't nominate someone for something they're uncomfortable being associated with.</p>
+
+  <p><strong>7. No fake submissions.</strong> Don't submit false or misleading nominations.</p>
+  </strong>By following these guidelines, we can keep Pony Town Collective a safe, fun and welcoming place for everypony!</strong>
+
+</details>
