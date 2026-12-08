@@ -152,3 +152,77 @@
   <img src="https://img.shields.io/badge/NOMINATE_SOMEONE!-800020?style=for-the-badge" alt="Nominate Someone!">
 </a>
 
+<img width="100%" height="150" alt="tumblr_16cace9e9dc5cd56af57b1dfae641ab5_ee233382_2048" src="https://github.com/user-attachments/assets/07d875ef-e211-4522-b6d5-64a745eddd1b" />
+
+# DIRECTORY
+
+<h2 align="center">
+  <img src="https://github.com/user-attachments/assets/13530db1-ce64-442a-920e-a1dfff6d7feb" width="30" alt="">
+  FICTIONKINS
+</h2>
+
+<!-- Entries go here -->
+
+<h2 align="center">
+  <img src="https://github.com/user-attachments/assets/8957e1b9-cdca-490e-9872-37a5f496d1c6" width="30" alt="">
+  BUILDERS OF PT
+</h2>
+
+<!-- Entries go here -->
+
+<h2 align="center">
+  <img src="https://github.com/user-attachments/assets/09d1c303-e4e5-4aa0-a5a5-9a0aa87081f3" width="30" alt="">
+  FRIENDLIEST PLAYER
+</h2>
+
+<!-- Entries go here -->
+
+<h2 align="center">
+  <img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt="">
+  BEST COUPLE
+</h2>
+
+<!-- Entries go here -->
+
+<h2 align="center">
+  <img src="https://github.com/user-attachments/assets/857c4178-62d7-4cd0-8027-a06cfb64acd0" width="30" alt="">
+  MOST RECOGNISED PLAYER
+</h2>
+
+<!-- Entries go here -->
+
+<h2 align="center">
+  <img src="https://github.com/user-attachments/assets/839bd2cc-3d1c-4da6-af64-815f1228464d" width="30" alt="">
+  BEST DUO
+</h2>
+
+<!-- Entries go here -->
+
+<h2 align="center">
+  <img src="https://github.com/user-attachments/assets/69290e2b-4ac1-4568-a95a-e9391ac48321" width="30" alt="">
+  CHARACTERS
+</h2>
+
+<!-- Entries go here -->
+
+<h2 align="center">
+  <img src="https://github.com/user-attachments/assets/309fb1e5-663c-4777-aac1-b2d720d90549" width="30" alt="">
+  PRETTIEST PONY
+</h2>
+
+<!-- Entries go here -->
+
+
+
+<details>
+  <summary>
+    <img src="https://img.shields.io/badge/CREDITS_%26_INSPIRATION-800020?style=for-the-badge" alt="Credits & Inspiration">
+  </summary>
+
+  Pony Town Collective is inspired by various Pony Town nomination and award accounts.
+
+  We do not claim ownership of the original concept or idea behind these projects. PTC is simply our own take on the concept, made for fun and to recognise members of the Pony Town community.
+
+  All credit goes to the original creators who inspired this project!
+
+</details>
