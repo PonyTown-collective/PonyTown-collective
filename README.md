@@ -109,3 +109,37 @@
   </strong>By following these guidelines, we can keep Pony Town Collective a safe, fun and welcoming place for everypony!</strong>
 
 </details>
+
+
+<details>
+  <summary>
+    <img src="https://img.shields.io/badge/CONTACT_/_REPORT-800020?style=for-the-badge" alt="Contact / Report">
+  </summary>
+
+  <br>
+
+  <p><strong>REPORTS & CORRECTIONS</strong></p>
+
+  <p>All Atabook submissions are private and only visible to the PTC owner.</p>
+
+  <p>Reports can be submitted anonymously. You may also choose to state your name or identity; either way, your submission stays private.</p>
+
+  <p>If you're reporting someone, please include a link to evidence, such as a Google Doc or another source containing actual proof.</p>
+
+  <p>If you notice an error in the directory (wrong name, wrong section, incorrect information, etc.), please report it through Atabook.</p>
+
+  <p><strong>CHANGES & REMOVALS</strong></p>
+
+  <p>If you wish to change an entry, you must provide proof that you are the person concerned, or proof that the actual owner of the GitHub account previously agreed to the change. These requests cannot be anonymous.</p>
+
+  <p>If you wish to have an entry removed, please provide the same information and proof.</p>
+
+  <p><strong>SUGGESTIONS & QUESTIONS</strong></p>
+
+  <p>For suggestions, ideas or general questions, contact us through our Strawpage using the corresponding gimmick.</p>
+
+  <p><strong>IMPORTANT</strong></p>
+
+  <p>Please do not send nomination submissions through Atabook. All nominations must be submitted through the appropriate Strawpage gimmicks!</p>
+
+</details>
