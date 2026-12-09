@@ -213,6 +213,8 @@
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/soapgaz">@soapgaz</a> is Pony Town's Simon Riley (CoD)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/softtoyshark">@softtoyshark</a> is Pony Town's Harvey Dent/Two Face (DC)!
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/ultronirl">@ultronirl</a> is Pony Town's Ultron (Marvel)!
 
 
