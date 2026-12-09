@@ -161,7 +161,7 @@
   FICTIONKINS
 </h2>
 
-<!-- Entries go here -->
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/vladzej">@vladzej</a> is a Makarov fictionkin!
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/8957e1b9-cdca-490e-9872-37a5f496d1c6" width="30" alt="">
@@ -203,7 +203,11 @@
   CHARACTERS
 </h2>
 
-<!-- Entries go here -->
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/panacealove">@panacealove</a> is Pony Town's ParrotX2 (MCYT)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/vladzej">@vladzej</a> is Pony Town's Makarov!
+
+
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/309fb1e5-663c-4777-aac1-b2d720d90549" width="30" alt="">
