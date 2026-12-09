@@ -209,9 +209,7 @@
   <img src="https://github.com/user-attachments/assets/309fb1e5-663c-4777-aac1-b2d720d90549" width="30" alt="">
   PRETTIEST PONY
 </h2>
-
-<!-- Entries go here -->
-
+<a href="https://github.com/0tsukaresummer">@0tsukaresummer</a> has one of Pony Town's prettiest ponies!
 
 
 <details>
