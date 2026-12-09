@@ -203,6 +203,8 @@
   CHARACTERS
 </h2>
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/Aspenolia">@Aspenolia</a> is Pony Town's Azurewrath/Aspen (Forsaken)!
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/chIoroform">@chIoroform</a> is Pony Town's Doctor Strange (Marvel)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/lacette">@lacette</a> is Pony Town's Mister Fantastic (Marvel)!
