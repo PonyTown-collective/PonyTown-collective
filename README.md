@@ -196,7 +196,7 @@
   BEST DUO
 </h2>
 
- <a href="https://github.com/soapgaz)">@soapgaz</a> and  <a href="https://github.com/frix6x">@frix6x</a> are Pony Town's best duo!
+ <a href="https://github.com/soapgaz">@soapgaz</a> and  <a href="https://github.com/frix6x">@frix6x</a> are Pony Town's best duo!
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/69290e2b-4ac1-4568-a95a-e9391ac48321" width="30" alt="">
@@ -207,7 +207,7 @@
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/vladzej">@vladzej</a> is Pony Town's Makarov!
 
-<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/soapgaz)">@soapgaz</a> is Pony Town's Simon Riley (CoD)!
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/soapgaz">@soapgaz</a> is Pony Town's Simon Riley (CoD)!
 
 
 <h2 align="center">
