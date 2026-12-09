@@ -205,9 +205,11 @@
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/panacealove">@panacealove</a> is Pony Town's ParrotX2 (MCYT)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/soapgaz">@soapgaz</a> is Pony Town's Simon Riley (CoD)!
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/vladzej">@vladzej</a> is Pony Town's Makarov!
 
-<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/soapgaz">@soapgaz</a> is Pony Town's Simon Riley (CoD)!
+
 
 
 <h2 align="center">
