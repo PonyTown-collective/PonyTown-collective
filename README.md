@@ -196,7 +196,7 @@
   BEST DUO
 </h2>
 
- <a href="https://github.com/soapgaz">@soapgaz</a> and  <a href="https://github.com/frix6x">@frix6x</a> are Pony Town's best duo!
+   <img src="https://github.com/user-attachments/assets/839bd2cc-3d1c-4da6-af64-815f1228464d" width="30" alt=""> <a href="https://github.com/soapgaz">@soapgaz</a> and  <a href="https://github.com/frix6x">@frix6x</a> are Pony Town's best duo!
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/69290e2b-4ac1-4568-a95a-e9391ac48321" width="30" alt="">
