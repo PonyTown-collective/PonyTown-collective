@@ -224,7 +224,7 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> href="https://github.com/god-of-stories">@god-of-stories</a> is Pony Town's Loki Laufeyson fictionkin!
 
-<a href="https://github.com/god-of-stories">@god-of-stories</a> is Pony Town's Loki Laufeyson (Marvel)!
+
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/8957e1b9-cdca-490e-9872-37a5f496d1c6" width="30" alt="">
@@ -273,6 +273,7 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/chIoroform">@chIoroform</a> is Pony Town's Doctor Strange (Marvel)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/god-of-stories">@god-of-stories</a> is Pony Town's Loki Laufeyson (Marvel)!
+
 
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/hood-net ">@hood-net </a> is Pony Town's Jason Todd!
