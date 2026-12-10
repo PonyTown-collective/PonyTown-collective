@@ -153,40 +153,57 @@
 </a>
 
 <details>
-  <summary> FAQ</summary>
+<summary>
+    <img src="https://img.shields.io/badge/FAQ-800020?style=for-the-badge" alt="FAQ">
+  </summary>
 
-  <p><b>Can I nominate the same person in multiple categories?</b></p>
-  <p>Yes! Someone can be nominated in multiple categories. For example, someone can be Pony Town's Freddy Fazbear and also a Freddy Fazbear fictionkin.</p>
+<br><br>
+<strong>Can I nominate the same person in multiple categories?</strong><br>
+Yes! Someone can be nominated in multiple categories. For example, someone can be Pony Town's Freddy Fazbear and also a Freddy Fazbear fictionkin.
 
-  <p><b>Can I nominate myself?</b></p>
-  <p>Yes! Self nominations are allowed.</p>
+<br><br>
+<strong>Can I nominate myself?</strong><br>
+Yes! Self-nominations are allowed.
 
-  <p><b>Can I nominate more than one person?</b></p>
-  <p>Absolutely! You can nominate multiple people, including in the same category.</p>
+<br><br>
+<strong>Can I nominate more than one person?</strong><br>
+Absolutely! You can nominate multiple people, including in the same category.
 
-  <p><b>Can I nominate someone who has already been nominated?</b></p>
-  <p>Yes! Duplicate nominations are welcome. However, each person will only have one listing per category.If they already have a character they can be nominated in a different category!</p>
+<br><br>
+<strong>Can I nominate someone who has already been nominated?</strong><br>
+Yes! Duplicate nominations are welcome. However, each person will only have one listing per category. If they already have a character, they can be nominated in a different category!
 
-  <p><b>Can I nominate the same character more than once?</b></p>
-  <p>No. A character can only be claimed by one account within the same category. If someone uses multiple accounts, each account can represent a different character.</p>
+<br><br>
+<strong>Can I nominate the same character more than once?</strong><br>
+No. A character can only be claimed by one account within the same category. If someone uses multiple accounts, each account can represent a different character.
 
-  <p><b>Can someone be nominated in different categories?</b></p>
-  <p>Yes! Being nominated in one category does not prevent someone from being nominated in another.</p>
+<br><br>
+<strong>Can someone be nominated in different categories?</strong><br>
+Yes! Being nominated in one category does not prevent someone from being nominated in another.
 
-  <p><b>If a character is already taken in one category, can I nominate them in another?</b></p>
-  <p>Yes! Characters are only considered taken within their respective categories. For example, if someone is already Pony Town's Freddy Fazbear, that doesn't prevent someone else from being nominated as a Freddy Fazbear fictionkin. Each category is treated separately!</p>
+<br><br>
+<strong>If a character is already taken in one category, can I nominate them in another?</strong><br>
+Yes! Characters are only considered taken within their respective categories. For example, if someone is already Pony Town's Freddy Fazbear, that doesn't prevent someone else from being nominated as a Freddy Fazbear fictionkin. Each category is treated separately!
 
-  <p><b>Are all nominations accepted?</b></p>
-  <p>Most nominations are accepted! However, nominations may be declined if the character has already been claimed by someone else.</p>
+<br><br>
+<strong>Are all nominations accepted?</strong><br>
+Most nominations are accepted! However, a nomination may be declined if the character has already been claimed by someone else, if no GitHub username is provided, or if the nomination is submitted incorrectly.
 
-  <p><b>Can I suggest a new category?</b></p>
-  <p>Yes! You can suggest new categories for PTC to consider.</p>
+Please submit nominations through the Nominations section rather than General Questions & Suggestions or the Atabook. Submissions made through other sections may not be considered.
 
-  <p><b>Can I change or correct my nomination?</b></p>
-  <p>Yes! If you made a mistake or want to change something, contact us and we'll help.</p>
+Please follow the submission format and include all required information.
 
-  <p><b>What happens if I no longer want to be nominated?</b></p>
-  <p>You can contact us and request to have your listing removed.</p>
+<br><br>
+<strong>Can I suggest a new category?</strong><br>
+Yes! You can suggest new categories for PTC to consider.
+
+<br><br>
+<strong>Can I change or correct my nomination?</strong><br>
+Yes! If you made a mistake or want to change something, contact us and we'll help.
+
+<br><br>
+<strong>What happens if I no longer want to be nominated?</strong><br>
+You can contact us and request to have your listing removed.
 
 </details>
 
