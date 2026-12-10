@@ -152,6 +152,44 @@
   <img src="https://img.shields.io/badge/NOMINATE_SOMEONE!-800020?style=for-the-badge" alt="Nominate Someone!">
 </a>
 
+<details>
+  <summary> FAQ</summary>
+
+  <p><b>Can I nominate the same person in multiple categories?</b></p>
+  <p>Yes! Someone can be nominated in multiple categories. For example, someone can be Pony Town's Freddy Fazbear and also a Freddy Fazbear fictionkin.</p>
+
+  <p><b>Can I nominate myself?</b></p>
+  <p>Yes! Self nominations are allowed.</p>
+
+  <p><b>Can I nominate more than one person?</b></p>
+  <p>Absolutely! You can nominate multiple people, including in the same category.</p>
+
+  <p><b>Can I nominate someone who has already been nominated?</b></p>
+  <p>Yes! Duplicate nominations are welcome. However, each person will only have one listing per category.If they already have a character they can be nominated in a different category!</p>
+
+  <p><b>Can I nominate the same character more than once?</b></p>
+  <p>No. A character can only be claimed by one account within the same category. If someone uses multiple accounts, each account can represent a different character.</p>
+
+  <p><b>Can someone be nominated in different categories?</b></p>
+  <p>Yes! Being nominated in one category does not prevent someone from being nominated in another.</p>
+
+  <p><b>If a character is already taken in one category, can I nominate them in another?</b></p>
+  <p>Yes! Characters are only considered taken within their respective categories. For example, if someone is already Pony Town's Freddy Fazbear, that doesn't prevent someone else from being nominated as a Freddy Fazbear fictionkin. Each category is treated separately!</p>
+
+  <p><b>Are all nominations accepted?</b></p>
+  <p>Most nominations are accepted! However, nominations may be declined if the character has already been claimed by someone else.</p>
+
+  <p><b>Can I suggest a new category?</b></p>
+  <p>Yes! You can suggest new categories for PTC to consider.</p>
+
+  <p><b>Can I change or correct my nomination?</b></p>
+  <p>Yes! If you made a mistake or want to change something, contact us and we'll help.</p>
+
+  <p><b>What happens if I no longer want to be nominated?</b></p>
+  <p>You can contact us and request to have your listing removed.</p>
+
+</details>
+
 <img width="100%" height="150" alt="tumblr_16cace9e9dc5cd56af57b1dfae641ab5_ee233382_2048" src="https://github.com/user-attachments/assets/07d875ef-e211-4522-b6d5-64a745eddd1b" />
 
 # DIRECTORY
@@ -164,6 +202,8 @@
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/vladzej">@vladzej</a> is Pony Town's Makarov fictionkin!
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/bornwithoutbones">@bornwithoutbones</a> is Pony Town's Richard Grayson fictionkin!
+
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/ultronirl">@ultronirl</a> is Pony Town's Ultron fictionkin!
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/8957e1b9-cdca-490e-9872-37a5f496d1c6" width="30" alt="">
