@@ -230,7 +230,11 @@ You can contact us and request to have your listing removed.
   FICTIONKINS
 </h2>
 
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/Crazybloxer">@Crazybloxer</a> is Pony Town's Crazyblox fictionkin!
+
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/vladzej">@vladzej</a> is Pony Town's Makarov fictionkin!
+
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/Jeverus">@Jeverus</a> is Pony Town's Slasher fictionkin!
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/bornwithoutbones">@bornwithoutbones</a> is Pony Town's Richard Grayson fictionkin!
 
@@ -286,6 +290,9 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/chIoroform">@chIoroform</a> is Pony Town's Doctor Strange (Marvel)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/Crazybloxer">@Crazybloxer</a> is Pony Town's Crazyblox (Flood Escspe)!
+
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/god-of-stories">@god-of-stories</a> is Pony Town's Loki Laufeyson (Marvel)!
 
 
@@ -293,6 +300,8 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/hood-net ">@hood-net </a> is Pony Town's Jason Todd!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/impulsivebart ">@impulsivebart </a> is Pony Town's Bart Allen (DC)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/Jeverus">@Jeverus </a> is Pony Town's Slasher (Forsaken)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/lacette">@lacette</a> is Pony Town's Mister Fantastic (Marvel)!
 
