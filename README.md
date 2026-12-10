@@ -241,7 +241,7 @@ You can contact us and request to have your listing removed.
   BEST COUPLE
 </h2>
 
-<!-- Entries go here -->
+<img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/soapgaz">@soapgaz</a> and  <a href="https://github.com/frix6x">@frix6x</a> are Pony Town's best couple!
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/857c4178-62d7-4cd0-8027-a06cfb64acd0" width="30" alt="">
@@ -255,7 +255,7 @@ You can contact us and request to have your listing removed.
   BEST DUO
 </h2>
 
-   <img src="https://github.com/user-attachments/assets/839bd2cc-3d1c-4da6-af64-815f1228464d" width="30" alt=""> <a href="https://github.com/soapgaz">@soapgaz</a> and  <a href="https://github.com/frix6x">@frix6x</a> are Pony Town's best duo!
+   <img src="https://github.com/user-attachments/assets/839bd2cc-3d1c-4da6-af64-815f1228464d" width="30" alt=""> <a href="https://github.com/soapgaz">@soapgaz</a> and  <a href="https://github.com/vladzej">@vladzej</a> are Pony Town's best duo!
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/69290e2b-4ac1-4568-a95a-e9391ac48321" width="30" alt="">
