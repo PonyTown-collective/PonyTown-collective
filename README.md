@@ -207,6 +207,20 @@ You can contact us and request to have your listing removed.
 
 </details>
 
+<details>
+  <summary>
+    <img src="https://img.shields.io/badge/CREDITS_%26_INSPIRATION-800020?style=for-the-badge" alt="Credits & Inspiration">
+  </summary>
+
+  Pony Town Collective is inspired by various Pony Town nomination and award accounts.
+
+  We do not claim ownership of the original concept or idea behind these projects. PTC is simply our own take on the concept, made for fun and to recognise members of the Pony Town community.
+
+  All credit goes to the original creators who inspired this project!
+
+</details>
+
+
 <img width="100%" height="150" alt="tumblr_16cace9e9dc5cd56af57b1dfae641ab5_ee233382_2048" src="https://github.com/user-attachments/assets/07d875ef-e211-4522-b6d5-64a745eddd1b" />
 
 # DIRECTORY
@@ -310,15 +324,3 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/f7c80370-f4c0-4d02-ab2d-8006a4a52e9e" width="20">
 <a href="https://github.com/0tsukaresummer">@0tsukaresummer</a> has one of Pony Town's prettiest ponies!
 
-<details>
-  <summary>
-    <img src="https://img.shields.io/badge/CREDITS_%26_INSPIRATION-800020?style=for-the-badge" alt="Credits & Inspiration">
-  </summary>
-
-  Pony Town Collective is inspired by various Pony Town nomination and award accounts.
-
-  We do not claim ownership of the original concept or idea behind these projects. PTC is simply our own take on the concept, made for fun and to recognise members of the Pony Town community.
-
-  All credit goes to the original creators who inspired this project!
-
-</details>
