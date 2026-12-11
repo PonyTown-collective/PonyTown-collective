@@ -6,7 +6,13 @@
 
 </div>
 
+<div align="center">
 
+# $\color{#c62828}{\textbf{  🎄 The Christmas seasonal update is here! 🎄!!}}$
+
+</div>
+
+### 🎄 [PTC Christmas Community Board](https://ptcccb.straw.page/) - Leave a message for the community!
 
 <details>
   <summary>
