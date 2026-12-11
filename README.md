@@ -98,7 +98,7 @@ Also if you wish to leave your Deco my tree link we'll put it up so others can v
 
   <p><strong>1. No spamming.</strong> Please don't repeatedly nominate the same person if they haven't been added.</p>
 
-  <p><strong>2. Check the directory first.</strong> If your nomination hasn't appeared, check whether the character, yumeship or fict is already taken.</p>
+  <p><strong>2. Check the directory first.</strong> If your nomination hasn't appeared, check whether the character, yumeship or fict is already taken or if your GitHub username is correctly written.</p>
 
   <p><strong>3. Respect privacy.</strong> Do not share anyone's personal information.</p>
 
@@ -336,9 +336,9 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/softtoyshark">@softtoyshark</a> is Pony Town's Harvey Dent/Two Face (DC)!
 
-<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/TONEEDEAFF">@TONEEDEAFF</a> is Pony Town's Reaper (Overwatch)!
-
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/shotgunsinners">@shotgunsinners</a> is Pony Town's Kaeya Alberich (Genshin Impact)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/TONEEDEAFF">@TONEEDEAFF</a> is Pony Town's Reaper (Overwatch)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/ultronirl">@ultronirl</a> is Pony Town's Ultron (Marvel)!
 
