@@ -188,6 +188,12 @@ Yes! Being nominated in one category does not prevent someone from being nominat
 <strong>If a character is already taken in one category, can I nominate them in another?</strong><br>
 Yes! Characters are only considered taken within their respective categories. For example, if someone is already Pony Town's Freddy Fazbear, that doesn't prevent someone else from being nominated as a Freddy Fazbear fictionkin. Each category is treated separately!
 
+**Can I nominate character duos?**
+
+Yes! You can nominate two players together as a character duo. Include both players' GitHub usernames and the characters they portray.
+
+Example: `Player A and Player B are Pony Town's [Character A] and [Character B] duo!`
+
 <br><br>
 <strong>Are all nominations accepted?</strong><br>
 Most nominations are accepted! However, a nomination may be declined if the character has already been claimed by someone else, if no GitHub username is provided, or if the nomination is submitted incorrectly.
