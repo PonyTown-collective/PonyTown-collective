@@ -322,7 +322,7 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/n1n4xoxo">@n1n4xoxo</a> is Pony Town's Nina Hopkins/Nina TK (CRP)!
 
-<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> narcassisticpersonalitydisorder Is Diego Brando (Steel Ball Run)! (please provide a valid GitHub username ^^!)
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> narcassisticpersonalitydisorder Is Pony Town's Diego Brando (Steel Ball Run)! (GitHub username needs verification.)
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/opioiid">@opioiid</a> is Pony Town's HotPants (Steel Ball Run)!
 
