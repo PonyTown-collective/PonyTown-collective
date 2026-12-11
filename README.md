@@ -12,8 +12,8 @@
 
 </div>
 
-### 🎄 [PTC Christmas Community Board](https://ptcccb.straw.page/) - Leave a message for the community!
-
+### 🎄 [PTC Christmas Community Board](https://ptcccb.straw.page/) - Leave a message for the community,anon or not, your choice!
+Also if you wish to leave your Deco my tree link we'll put it up so others can visit your trees and decorate them! 
 <details>
   <summary>
     <img src="https://img.shields.io/badge/ABOUT-8B4545?style=for-the-badge" alt="ABOUT">
