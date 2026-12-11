@@ -1,8 +1,10 @@
 <div align="center">
 
-# $\color{#c62828}{\textbf{WELCOME!}}$
+# $\color{#c62828}{\textbf{𝒲𝑒𝓁𝒸𝑜𝓂𝑒!
+!}}$
 
-**$\color{#27823b}{\textbf{Welcome to Pony Town Collective!}}$**
+**$\color{#27823b}{\textbf{ᴡᴇʟᴄᴏᴍᴇ ᴛᴏ ᴘᴏɴʏ ᴛᴏᴡɴ ᴄᴏʟʟᴇᴄᴛɪᴠᴇ!
+}}$**
 
 </div>
 
