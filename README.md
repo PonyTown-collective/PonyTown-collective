@@ -301,6 +301,8 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/bornwithoutbones">@bornwithoutbones</a> is Pony Town's Richard Grayson (DC)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/b-e-e-d-z">@b-e-e-d-z</a> is Pony Town's Lucy steel (Jojos bizzare adventure: Steel Ball Run)!
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/chIoroform">@chIoroform</a> is Pony Town's Doctor Strange (Marvel)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/Crazybloxer">@Crazybloxer</a> is Pony Town's Crazyblox (Flood Escspe)!
@@ -320,7 +322,15 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/n1n4xoxo">@n1n4xoxo</a> is Pony Town's Nina Hopkins/Nina TK (CRP)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> narcassisticpersonalitydisorder Is Diego Brando (Steel Ball Run)! (please provide a valid GitHub username ^^!)
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/opioiid">@opioiid</a> is Pony Town's HotPants (Steel Ball Run)!
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/panacealove">@panacealove</a> is Pony Town's ParrotX2 (MCYT)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/phiIemon">@phiIemon</a> is Pony Town's  Johnny Joestar (Steel Ball Run)!
+
+
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/soapgaz">@soapgaz</a> is Pony Town's Simon Riley (CoD)!
 
