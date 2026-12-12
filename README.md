@@ -248,6 +248,8 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/ManicCentipede">@ManicCentipede</a> is Pony Town's Nina Hopkins/Nina TK fictionkin!
 
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/spokeisheres">@spokeisheres</a> is Pony Town's Spoke fictionkin!
+
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/bornwithoutbones">@bornwithoutbones</a> is Pony Town's Richard Grayson fictionkin!
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/ultronirl">@ultronirl</a> is Pony Town's Ultron fictionkin!
