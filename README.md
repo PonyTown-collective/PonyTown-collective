@@ -256,10 +256,13 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/spokeisheres">@spokeisheres</a> is Pony Town's Spoke fictionkin!
 
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/T0R4X">@T0R4X</a> is Pony Town's Medic fictionkin!
+
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/bornwithoutbones">@bornwithoutbones</a> is Pony Town's Richard Grayson fictionkin!
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/ultronirl">@ultronirl</a> is Pony Town's Ultron fictionkin!
 
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/UKofGreatBritain">@UKofGreatBritain</a> is Pony Town's Arthur Kirkland fictionkin!
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/god-of-stories">@god-of-stories</a> is Pony Town's Loki Laufeyson fictionkin!
 
@@ -288,12 +291,14 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/soapgaz">@soapgaz</a> and  <a href="https://github.com/frix6x">@frix6x</a> are one of Pony Town's best couples!
 
+<img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/T0R4X">@T0R4X</a> and  <a href="https://github.com/Noctiluvancy">@Noctiluvancy</a> are one of Pony Town's best couples!
+
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/857c4178-62d7-4cd0-8027-a06cfb64acd0" width="30" alt="">
   MOST RECOGNISED PLAYER
 </h2>
 
-<!-- Entries go here -->
+ <img src="https://github.com/user-attachments/assets/857c4178-62d7-4cd0-8027-a06cfb64acd0" width="30" alt=""> <a href="https://github.com/dudeitude">@dudeitude</a> is one of Pony Town's most recognised players!
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/839bd2cc-3d1c-4da6-af64-815f1228464d" width="30" alt="">
@@ -302,12 +307,17 @@ You can contact us and request to have your listing removed.
 
    <img src="https://github.com/user-attachments/assets/839bd2cc-3d1c-4da6-af64-815f1228464d" width="30" alt=""> <a href="https://github.com/soapgaz">@soapgaz</a> and  <a href="https://github.com/vladzej">@vladzej</a> are one of Pony Town's best duos!
 
+ <img src="https://github.com/user-attachments/assets/839bd2cc-3d1c-4da6-af64-815f1228464d" width="30" alt=""> <a href="https://github.com/NocturnalWhisper">@NocturnalWhisper</a> and  <a href="https://github.com/sharpestvictory">@sharpestvictory</a> are one of Pony Town's best duos!
+
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/69290e2b-4ac1-4568-a95a-e9391ac48321" width="30" alt="">
   CHARACTERS
 </h2>
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/Aspenolia">@Aspenolia</a> is Pony Town's Azurewrath/Aspen (Forsaken)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/AdiosT0reador">@AdiosT0reador</a> is Pony Town's Sua (Zombie Stage)!
+
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/bornwithoutbones">@bornwithoutbones</a> is Pony Town's Richard Grayson (DC)!
 
@@ -342,6 +352,7 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/n1n4xoxo">@n1n4xoxo</a> is Pony Town's Nina Hopkins/Nina TK (CRP)!
 
+Skid's Dad (Spooky Month)<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/NocturnalWhisper">@NocturnalWhisper</a> is Pony Town's Skid's Dad (Spooky Month)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/opioiid">@opioiid</a> is Pony Town's HotPants (Steel Ball Run)!
 
@@ -359,7 +370,13 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/TONEEDEAFF">@TONEEDEAFF</a> is Pony Town's Reaper (Overwatch)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/THEONEANDONLYNICOROBIN">@THEONEANDONLYNICOROBIN</a> is Pony Town's Nico Robin (One Piece)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/T0R4X">@T0R4X</a> is Pony Town's Medic (Team Fortress 2)!
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/ultronirl">@ultronirl</a> is Pony Town's Ultron (Marvel)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/UKofGreatBritain">@UKofGreatBritain</a> is Pony Town's Arthur Kirkland (Hetalia)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/victimtwo">@victimtwo</a> is Pony Town's Carmen (Project Moon)!
 
