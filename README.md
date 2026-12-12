@@ -71,6 +71,10 @@ Also if you wish to leave your Deco my tree link we'll put it up so others can v
 <p>
   <img src="https://github.com/user-attachments/assets/309fb1e5-663c-4777-aac1-b2d720d90549" width="30" alt="">
   <img src="https://img.shields.io/badge/PRETTIEST_PONY-E84393?style=flat&labelColor=E84393&color=E84393">
+
+
+<img src="https://github.com/user-attachments/assets/d16ea615-c11a-4bf1-912d-fea4301a4f05" width="30" alt="">
+  <img src="https://img.shields.io/badge/CHARACTER_DUOS_AND_GROUPS-FFFFFF?style=flat&labelColor=FFFFFF&color=FFFFFF">
 </p>
 </details>
 
@@ -411,7 +415,7 @@ You can contact us and request to have your listing removed.
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/d16ea615-c11a-4bf1-912d-fea4301a4f05" width="30" alt="">
-  CHARACTER DUOS
+  CHARACTER DUOS & GROUPS
 </h2>
 
 <img src="https://github.com/user-attachments/assets/d16ea615-c11a-4bf1-912d-fea4301a4f05" width="30" alt=""> <a href="https://github.com/T0R4X">@T0R4X</a> and  <a href="https://github.com/Noctiluvancy">@Noctiluvancy</a> are Pony Town's Medic and Heavy duo! (Team Fortress 2)!
