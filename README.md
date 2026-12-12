@@ -284,7 +284,9 @@ You can contact us and request to have your listing removed.
 
 </h2>
 
-<img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/soapgaz">@soapgaz</a> and  <a href="https://github.com/frix6x">@frix6x</a> are Pony Town's best couple!
+<img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/N0VALIT3">@N0VALIT3</a> and  <a href="https://github.com/ss0rucr">@ss0rucr</a> are one of Pony Town's best couples!
+
+<img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/soapgaz">@soapgaz</a> and  <a href="https://github.com/frix6x">@frix6x</a> are one of Pony Town's best couples!
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/857c4178-62d7-4cd0-8027-a06cfb64acd0" width="30" alt="">
