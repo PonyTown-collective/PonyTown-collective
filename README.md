@@ -347,6 +347,7 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/god-of-stories">@god-of-stories</a> is Pony Town's Loki Laufeyson (Marvel)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/gummysharks">@gummysharks</a> is Pony Town's Phainon (Honkai: Star Rail)!
 
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/hood-net ">@hood-net </a> is Pony Town's Jason Todd!
@@ -405,6 +406,8 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/vladzej">@vladzej</a> is Pony Town's Makarov!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/vxgetaics">@vxgetaics</a> is Pony Town's Vegeta (Dragon Ball)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/xyzhiyuu">@xyzhiyuu</a> is Pony Town's Diluc Ragnvindr (Genshin Impact)!
 
 
 <h2 align="center">
