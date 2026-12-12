@@ -241,6 +241,10 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/Crazybloxer">@Crazybloxer</a> is Pony Town's Crazyblox fictionkin!
 
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/CraigTvcker">@CraigTvcker</a> is Pony Town's Craig Tucker fictionkin!
+
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/ERIC-T-CARTMAN">@ERIC-T-CARTMAN</a> is Pony Town's Eric T. Cartman fictionkin!
+
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/vladzej">@vladzej</a> is Pony Town's Makarov fictionkin!
 
 
@@ -305,10 +309,13 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/b-e-e-d-z">@b-e-e-d-z</a> is Pony Town's Lucy steel (Jojos bizzare adventure: Steel Ball Run)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/CraigTvcker">@CraigTvcker</a> is Pony Town's Craig Tucker (South Park)!
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/chIoroform">@chIoroform</a> is Pony Town's Doctor Strange (Marvel)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/Crazybloxer">@Crazybloxer</a> is Pony Town's Crazyblox (Flood Escspe)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/ERIC-T-CARTMAN">@ERIC-T-CARTMAN</a> is Pony Town's Eric Cartman (South Park)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/god-of-stories">@god-of-stories</a> is Pony Town's Loki Laufeyson (Marvel)!
 
