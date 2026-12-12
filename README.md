@@ -297,6 +297,9 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/T0R4X">@T0R4X</a> and  <a href="https://github.com/Noctiluvancy">@Noctiluvancy</a> are one of Pony Town's best couples!
 
+<img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/antoneIIi">@antoneIIi</a> and  <a href="https://github.com/coldifiedmc">@coldifiedmc</a> are one of Pony Town's best couples!
+
+
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/857c4178-62d7-4cd0-8027-a06cfb64acd0" width="30" alt="">
   MOST RECOGNISED PLAYER
@@ -322,6 +325,7 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/AdiosT0reador">@AdiosT0reador</a> is Pony Town's Sua (Zombie Stage)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/antoneIIi">@antoneIIi</a> is Pony Town's Oscar Piastri (F1)! 
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/bornwithoutbones">@bornwithoutbones</a> is Pony Town's Richard Grayson (DC)!
 
@@ -370,6 +374,8 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/softtoyshark">@softtoyshark</a> is Pony Town's Harvey Dent/Two Face (DC)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/SodanGum">@SodanGum</a> is Pony Town's Cantarella!
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/shotgunsinners">@shotgunsinners</a> is Pony Town's Kaeya Alberich (Genshin Impact)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/TONEEDEAFF">@TONEEDEAFF</a> is Pony Town's Reaper (Overwatch)!
@@ -409,3 +415,9 @@ You can contact us and request to have your listing removed.
 </h2>
 
 <img src="https://github.com/user-attachments/assets/d16ea615-c11a-4bf1-912d-fea4301a4f05" width="30" alt=""> <a href="https://github.com/T0R4X">@T0R4X</a> and  <a href="https://github.com/Noctiluvancy">@Noctiluvancy</a> are Pony Town's Medic and Heavy duo! (Team Fortress 2)!
+
+<img src="https://github.com/user-attachments/assets/d16ea615-c11a-4bf1-912d-fea4301a4f05" width="30" alt=""> <a href="https://github.com/B-e-e-d-z">@B-e-e-d-z</a> and  <a href="https://github.com/phiIemon">@phiIemon</a> are Pony Town's Lucy Steel and Johnny Joestar duo! (Steel Ball Run)!
+
+<img src="https://github.com/user-attachments/assets/d16ea615-c11a-4bf1-912d-fea4301a4f05" width="30" alt=""> <a href="https://github.com/B-e-e-d-z">@B-e-e-d-z</a> and  <a href="https://github.com/opioiid">@opioiid</a> are Pony Town's Lucy Steel and  Hot Pants duo! (Steel Ball Run)!
+
+
