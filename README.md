@@ -243,6 +243,8 @@ You can contact us and request to have your listing removed.
   FICTIONKINS
 </h2>
 
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/Aspenolia">@Aspenolia</a> is Pony Town's Azurewrath fictionkin!
+
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/Crazybloxer">@Crazybloxer</a> is Pony Town's Crazyblox fictionkin!
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/CraigTvcker">@CraigTvcker</a> is Pony Town's Craig Tucker fictionkin!
