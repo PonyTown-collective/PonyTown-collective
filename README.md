@@ -247,6 +247,8 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/vladzej">@vladzej</a> is Pony Town's Makarov fictionkin!
 
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/IMLITERALLYNARANCIA">@IMLITERALLYNARANCIA</a> is Pony Town's Nico Robin fictionkin!
+
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/Jeverus">@Jeverus</a> is Pony Town's Slasher fictionkin!
 
@@ -335,6 +337,8 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/n1n4xoxo">@n1n4xoxo</a> is Pony Town's Nina Hopkins/Nina TK (CRP)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/itazura-tenshi">@itazura-tenshi</a> Is Pony Town's Diego Brando (Steel Ball Run)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/IMLITERALLYNARANCIA">@IMLITERALLYNARANCIA</a> Is Pony Town's Narancia (JoJo's Bizarre Adventure; Golden Wind)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/opioiid">@opioiid</a> is Pony Town's HotPants (Steel Ball Run)!
 
