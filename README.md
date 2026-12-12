@@ -264,7 +264,7 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/shotgunsinners">@shotgunsinners</a> is Pony Town's Kaeya fictionkin!
 
-
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/SUNBAESASUKE">@SUNBAESASUKE</a> is Pony Town's Ambrose Ariti fictionkin!
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/T0R4X">@T0R4X</a> is Pony Town's Medic fictionkin!
 
@@ -276,6 +276,7 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/god-of-stories">@god-of-stories</a> is Pony Town's Loki Laufeyson fictionkin!
 
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/G0reology">@G0reology</a> is Pony Town's Mail Jeevas fictionkin!
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/8957e1b9-cdca-490e-9872-37a5f496d1c6" width="30" alt="">
