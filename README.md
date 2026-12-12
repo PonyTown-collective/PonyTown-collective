@@ -274,7 +274,7 @@ You can contact us and request to have your listing removed.
   FRIENDLIEST PLAYER
 </h2>
 
-<!-- Entries go here -->
+<img src="https://github.com/user-attachments/assets/09d1c303-e4e5-4aa0-a5a5-9a0aa87081f3" width="30" alt=""> <a href="https://github.com/dsm6">@dsm6</a> is one of Pony Town's friendliest players!
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt="">
