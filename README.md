@@ -374,6 +374,9 @@ Skid's Dad (Spooky Month)<img src="https://github.com/user-attachments/assets/5e
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/T0R4X">@T0R4X</a> is Pony Town's Medic (Team Fortress 2)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/twottimey">@twottimey</a> is Pony Town's Two Time!
+
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/ultronirl">@ultronirl</a> is Pony Town's Ultron (Marvel)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/UKofGreatBritain">@UKofGreatBritain</a> is Pony Town's Arthur Kirkland (Hetalia)!
@@ -392,3 +395,13 @@ Skid's Dad (Spooky Month)<img src="https://github.com/user-attachments/assets/5e
 <img src="https://github.com/user-attachments/assets/f7c80370-f4c0-4d02-ab2d-8006a4a52e9e" width="20">
 <a href="https://github.com/0tsukaresummer">@0tsukaresummer</a> has one of Pony Town's prettiest ponies!
 
+
+
+
+
+<h2 align="center">
+  <img src="https://github.com/user-attachments/assets/d16ea615-c11a-4bf1-912d-fea4301a4f05" width="30" alt="">
+  CHARACTER DUOS
+</h2>
+
+<img src="https://github.com/user-attachments/assets/839bd2cc-3d1c-4da6-af64-815f1228464d" width="30" alt=""> <a href="https://github.com/T0R4X">@T0R4X</a> and  <a href="https://github.com/Noctiluvancy">@Noctiluvancy</a> are Pony Town's Medic and Heavy duo! (Team Fortress 2)!
