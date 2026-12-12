@@ -384,6 +384,9 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/shotgunsinners">@shotgunsinners</a> is Pony Town's Kaeya Alberich (Genshin Impact)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/sweetdovey">@sweetdovey</a> is Pony Town's One (BFDI)!
+
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/TONEEDEAFF">@TONEEDEAFF</a> is Pony Town's Reaper (Overwatch)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/THEONEANDONLYNICOROBIN">@THEONEANDONLYNICOROBIN</a> is Pony Town's Nico Robin (One Piece)!
