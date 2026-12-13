@@ -381,7 +381,7 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/phiIemon">@phiIemon</a> is Pony Town's  Johnny Joestar (Steel Ball Run)!
 
-
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/pupvalite">@pupvalite</a> is Pony Town's  Astro Novalite (Dandy's World)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/soapgaz">@soapgaz</a> is Pony Town's Simon Riley (CoD)!
 
