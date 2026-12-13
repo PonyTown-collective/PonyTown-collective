@@ -13,7 +13,7 @@
 </div>
 
 ### 🎄 [PTC Christmas Community Board](https://ptcccb.straw.page/) - Leave a message for the community,anon or not, your choice!
-Also if you wish to leave your Deco my tree link we'll put it up so others can visit your trees and decorate them! 
+ Nominations submitted through the PTC Christmas Community Board will NOT be accepted. To nominate someone, please use the designated 'Nominate Someone!' page.
 <details>
   <summary>
     <img src="https://img.shields.io/badge/ABOUT-8B4545?style=for-the-badge" alt="ABOUT">
@@ -147,7 +147,7 @@ Also if you wish to leave your Deco my tree link we'll put it up so others can v
 
   <p><strong>IMPORTANT</strong></p>
 
-  <p>Please do not send nomination submissions through Atabook. All nominations must be submitted through the appropriate Strawpage gimmicks!</p>
+  <p>Please do not send nomination submissions through Atabook or Christmas community board. They will not be accepted. All nominations must be submitted through the appropriate Strawpage gimmicks!</p>
 
 </details>
 
@@ -157,7 +157,7 @@ Also if you wish to leave your Deco my tree link we'll put it up so others can v
 
 <a href="https://nominationsptc.straw.page/">
   <img src="https://img.shields.io/badge/NOMINATE_SOMEONE!-800020?style=for-the-badge" alt="Nominate Someone!">
-</a>
+</a> <-------
 
 <details>
 <summary>
@@ -394,8 +394,6 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/THEONEANDONLYNICOROBIN">@THEONEANDONLYNICOROBIN</a> is Pony Town's Nico Robin (One Piece)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/T0R4X">@T0R4X</a> is Pony Town's Medic (Team Fortress 2)!
-
-<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/twottimey">@twottimey</a> is Pony Town's Two Time!
 
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/ultronirl">@ultronirl</a> is Pony Town's Ultron (Marvel)!
