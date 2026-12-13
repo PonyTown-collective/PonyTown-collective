@@ -90,6 +90,10 @@
   <br>
 
   Want to nominate someone? Simply follow the prompt provided for each category and submit your nomination through the corresponding Strawpage gimmick!
+ <p><strong>IMPORTANT</strong></p>
+
+  <p>Please do not send nomination submissions through Atabook or Christmas community board. They will not be accepted. All nominations must be submitted through the appropriate Strawpage gimmicks!</p>
+
 
 </details>
 
@@ -144,10 +148,6 @@
   <p><strong>SUGGESTIONS & QUESTIONS</strong></p>
 
   <p>For suggestions, ideas or general questions, contact us through our Strawpage using the corresponding gimmick.</p>
-
-  <p><strong>IMPORTANT</strong></p>
-
-  <p>Please do not send nomination submissions through Atabook or Christmas community board. They will not be accepted. All nominations must be submitted through the appropriate Strawpage gimmicks!</p>
 
 </details>
 
