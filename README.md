@@ -350,6 +350,9 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/ERIC-T-CARTMAN">@ERIC-T-CARTMAN</a> is Pony Town's Eric Cartman (South Park)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/FEMTANYLX">@FEMTANYLX</a> is Pony Town's  Lola (Brawl Stars)!
+
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/god-of-stories">@god-of-stories</a> is Pony Town's Loki Laufeyson (Marvel)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/gummysharks">@gummysharks</a> is Pony Town's Phainon (Honkai: Star Rail)!
@@ -395,6 +398,7 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/sweetdovey">@sweetdovey</a> is Pony Town's One (BFDI)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/S0CIALLY-AWKWARD">@S0CIALLY-AWKWARD</a> is Pony Town's Lolbit (Five Night's at Freddy's: Sister Location)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/TONEEDEAFF">@TONEEDEAFF</a> is Pony Town's Reaper (Overwatch)!
 
@@ -414,6 +418,8 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/vxgetaics">@vxgetaics</a> is Pony Town's Vegeta (Dragon Ball)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/xyzhiyuu">@xyzhiyuu</a> is Pony Town's Diluc Ragnvindr (Genshin Impact)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/2099s">@2099s</a> is Pony Town's Miguel O'Hara (Marvel/ATSV)!
 
 
 <h2 align="center">
