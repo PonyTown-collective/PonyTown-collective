@@ -92,7 +92,7 @@
   Want to nominate someone? Simply follow the prompt provided for each category and submit your nomination through the corresponding Strawpage gimmick!
  <p><strong>IMPORTANT</strong></p>
 
-  <p>Please do not send nomination submissions through Atabook or Christmas community board. They will not be accepted. All nominations must be submitted through the appropriate Strawpage gimmicks!</p>
+  <p>Please do not send nomination submissions through Atabook or Christmas community board. They will not be accepted. All nominations must be submitted through the appropriate Strawpage gimmicks! Where to nominate is shown with an arrow. Please.</p>
 
 
 </details>
