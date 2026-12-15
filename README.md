@@ -326,6 +326,10 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/B00SF3R">@B00SF3R</a> and  <a href="https://github.com/man0fMetal">@man0fMetal</a> are one of Pony Town's best couples!
 
+<img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/UlteriorBrutal">@UlteriorBrutal</a> and  <a href="https://github.com/endless-cycles">@endless-cycles</a> are one of Pony Town's best couples!
+
+
+
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/857c4178-62d7-4cd0-8027-a06cfb64acd0" width="30" alt="">
   MOST RECOGNISED PLAYER
@@ -363,6 +367,8 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/antoneIIi">@antoneIIi</a> is Pony Town's Oscar Piastri (F1)! 
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/bornwithoutbones">@bornwithoutbones</a> is Pony Town's Richard Grayson (DC)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/bannysuperman">@bannysuperman</a> is Pony Town's Superman (DC)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/b-e-e-d-z">@b-e-e-d-z</a> is Pony Town's Lucy steel (Jojos bizzare adventure: Steel Ball Run)!
 
@@ -425,6 +431,8 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/SodanGum">@SodanGum</a> is Pony Town's Cantarella!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/shotgunsinners">@shotgunsinners</a> is Pony Town's Kaeya Alberich (Genshin Impact)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/slimeciclee">@slimeciclee</a> is Pony Town's Slimecicle!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/sanguinesilence">@sanguinesilence</a> is Pony Town's Blot (Dandy's World)!
 
