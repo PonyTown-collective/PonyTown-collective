@@ -14,6 +14,8 @@
 
 ### 🎄 [PTC Christmas Community Board](https://ptcccb.straw.page/) - Leave a message for the community,anon or not, your choice!
  Nominations submitted through the PTC Christmas Community Board will NOT be accepted. To nominate someone, please use the designated 'Nominate Someone!' page.
+
+A little appreciation for everyone who takes the time to read the guidelines, provide all the necessary information, and make running PTC a little easier. You are appreciated more than you know.
 <details>
   <summary>
     <img src="https://img.shields.io/badge/ABOUT-8B4545?style=for-the-badge" alt="ABOUT">
@@ -251,6 +253,9 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/ERIC-T-CARTMAN">@ERIC-T-CARTMAN</a> is Pony Town's Eric T. Cartman fictionkin!
 
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/endless-cycles">@endless-cycles</a> is Pony Town's Majin Sonic fictionkin!
+
+
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/vladzej">@vladzej</a> is Pony Town's Makarov fictionkin!
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/IMLITERALLYNARANCIA">@IMLITERALLYNARANCIA</a> is Pony Town's Nico Robin fictionkin!
@@ -259,6 +264,8 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/Jeverus">@Jeverus</a> is Pony Town's Slasher fictionkin!
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/ManicCentipede">@ManicCentipede</a> is Pony Town's Nina Hopkins/Nina TK fictionkin!
+
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/meichuu">@meichuu</a> is Pony Town's Newt fictionkin!
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/naturalharmoniaa">@naturalharmoniaa</a> is Pony Town's N fictionkin!
 
@@ -282,6 +289,9 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/G0reology">@G0reology</a> is Pony Town's Mail Jeevas fictionkin!
 
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/Xingqiukisser">@Xingqiukisser</a> is Pony Town's Xingqiu fictionkin!
+
+
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/8957e1b9-cdca-490e-9872-37a5f496d1c6" width="30" alt="">
   BUILDERS OF PT
@@ -295,6 +305,10 @@ You can contact us and request to have your listing removed.
 </h2>
 
 <img src="https://github.com/user-attachments/assets/09d1c303-e4e5-4aa0-a5a5-9a0aa87081f3" width="30" alt=""> <a href="https://github.com/dsm6">@dsm6</a> is one of Pony Town's friendliest players!
+
+<img src="https://github.com/user-attachments/assets/09d1c303-e4e5-4aa0-a5a5-9a0aa87081f3" width="30" alt=""> <a href="https://github.com/Xingqiukisser">@Xingqiukisser</a> is one of Pony Town's friendliest players!
+
+
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt="">
@@ -310,6 +324,7 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/antoneIIi">@antoneIIi</a> and  <a href="https://github.com/coldifiedmc">@coldifiedmc</a> are one of Pony Town's best couples!
 
+<img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/B00SF3R">@B00SF3R</a> and  <a href="https://github.com/man0fMetal">@man0fMetal</a> are one of Pony Town's best couples!
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/857c4178-62d7-4cd0-8027-a06cfb64acd0" width="30" alt="">
@@ -327,6 +342,8 @@ You can contact us and request to have your listing removed.
 
  <img src="https://github.com/user-attachments/assets/839bd2cc-3d1c-4da6-af64-815f1228464d" width="30" alt=""> <a href="https://github.com/NocturnalWhisper">@NocturnalWhisper</a> and  <a href="https://github.com/sharpestvictory">@sharpestvictory</a> are one of Pony Town's best duos!
 
+<img src="https://github.com/user-attachments/assets/839bd2cc-3d1c-4da6-af64-815f1228464d" width="30" alt=""> <a href="https://github.com/UlteriorBrutal">@UlteriorBrutal</a> and  <a href="https://github.com/endless-cycles">@endless-cycles</a> are one of Pony Town's best duos!
+
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/69290e2b-4ac1-4568-a95a-e9391ac48321" width="30" alt="">
   CHARACTERS
@@ -342,6 +359,9 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/b-e-e-d-z">@b-e-e-d-z</a> is Pony Town's Lucy steel (Jojos bizzare adventure: Steel Ball Run)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/B00SF3R">@B00SF3R</a> is Pony Town's Boosfer (MCYT)!
+
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/CraigTvcker">@CraigTvcker</a> is Pony Town's Craig Tucker (South Park)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/chIoroform">@chIoroform</a> is Pony Town's Doctor Strange (Marvel)!
@@ -349,6 +369,8 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/Crazybloxer">@Crazybloxer</a> is Pony Town's Crazyblox (Flood Escspe)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/ERIC-T-CARTMAN">@ERIC-T-CARTMAN</a> is Pony Town's Eric Cartman (South Park)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/endless-cycles">@endless-cycles</a> is Pony Town's  Majin Sonic (Sonic CD 1993 / Sonic.exe)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/FEMTANYLX">@FEMTANYLX</a> is Pony Town's  Lola (Brawl Stars)!
 
@@ -371,6 +393,9 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/lacette">@lacette</a> is Pony Town's Mister Fantastic (Marvel)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/makotoyukiwoof">@makotoyukiwoof</a> is Pony Town's Robbie Reyes (Marvel)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/meichuu">@meichuu</a> is Pony Town's Newt (The Maze Runner)!
+
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/naturalharmoniaa">@naturalharmoniaa</a> is Pony Town's N (Pokémon)!
 
@@ -406,6 +431,8 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/T0R4X">@T0R4X</a> is Pony Town's Medic (Team Fortress 2)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/UlteriorBrutal">@UlteriorBrutal</a> is Pony Town's Lord X (Sonic.exe)!
+
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/ultronirl">@ultronirl</a> is Pony Town's Ultron (Marvel)!
 
@@ -418,6 +445,9 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/vxgetaics">@vxgetaics</a> is Pony Town's Vegeta (Dragon Ball)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/xyzhiyuu">@xyzhiyuu</a> is Pony Town's Diluc Ragnvindr (Genshin Impact)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/Xingqiukisser">@Xingqiukisser</a> is Pony Town's xingqiu (Genshin Impact)!
+
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/2099s">@2099s</a> is Pony Town's Miguel O'Hara (Marvel/ATSV)!
 
@@ -444,4 +474,8 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/d16ea615-c11a-4bf1-912d-fea4301a4f05" width="30" alt=""> <a href="https://github.com/B-e-e-d-z">@B-e-e-d-z</a> and  <a href="https://github.com/opioiid">@opioiid</a> are Pony Town's Lucy Steel and  Hot Pants duo! (Steel Ball Run)!
 
+<img src="https://github.com/user-attachments/assets/d16ea615-c11a-4bf1-912d-fea4301a4f05" width="30" alt=""> <a href="https://github.com/UlteriorBrutal">@UlteriorBrutal</a> and  <a href="https://github.com/endless-cycles">@endless-cycles</a> are Pony Town's Lord X and Majin Sonic duo! (Sonic.exe)!
+
+
+<img src="https://github.com/user-attachments/assets/d16ea615-c11a-4bf1-912d-fea4301a4f05" width="30" alt=""> <a href="https://github.com/meichuu">@meichuu</a> and  <a href="https://github.com/daziibyte">@daziibyte</a> are Pony Town's Loki and Magnus Chase duo! (MCGA)!
 
