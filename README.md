@@ -24,7 +24,7 @@ A little appreciation for everyone who takes the time to read the guidelines, pr
   <p>
     Pony Town Collective is a community nominations project
     dedicated to nominating,recognising and discovering players, creativity and contributions
-    throughout Pony Town!
+    throughout Pony Town! Please keep in mind as we do try to be as fast as possible with requests and nominations, this project is currently run by one person who has personal life outside of this project as it may have some issues,mistakes or not always be quick. If you notice any mistakes please do let us know through the PTC support atabook.
   </p>
 </details>
 
@@ -443,6 +443,10 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/TONEEDEAFF">@TONEEDEAFF</a> is Pony Town's Reaper (Overwatch)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/THEONEANDONLYNICOROBIN">@THEONEANDONLYNICOROBIN</a> is Pony Town's Nico Robin (One Piece)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/twottimey">@twottimey</a> is Pony Town's Two Time!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/TheLongLongHoliday">@TheLongLongHoliday</a> is Pony Town's Lt. Commander Data (Star Trek)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/T0R4X">@T0R4X</a> is Pony Town's Medic (Team Fortress 2)!
 
