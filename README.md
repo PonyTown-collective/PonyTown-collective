@@ -258,6 +258,9 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/vladzej">@vladzej</a> is Pony Town's Makarov fictionkin!
 
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/voidpup">@voidpup</a> is Pony Town's Noli fictionkin!
+
+
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/IMLITERALLYNARANCIA">@IMLITERALLYNARANCIA</a> is Pony Town's Nico Robin fictionkin!
 
 
@@ -330,6 +333,7 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/UlteriorBrutal">@UlteriorBrutal</a> and  <a href="https://github.com/endless-cycles">@endless-cycles</a> are one of Pony Town's best couples!
 
+<img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/voidpup">@voidpup</a> and  <a href="https://github.com/0SEVN7">@0SEVN7</a> are one of Pony Town's best couples!
 
 
 <h2 align="center">
@@ -383,6 +387,8 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/Crazybloxer">@Crazybloxer</a> is Pony Town's Crazyblox (Flood Escspe)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/DucksEatBreads">@DucksEatBreads</a> is Pony Town's John Constantine (DC)!
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/ERIC-T-CARTMAN">@ERIC-T-CARTMAN</a> is Pony Town's Eric Cartman (South Park)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/endless-cycles">@endless-cycles</a> is Pony Town's  Majin Sonic (Sonic CD 1993 / Sonic.exe)!
@@ -426,6 +432,8 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/pupvalite">@pupvalite</a> is Pony Town's  Astro Novalite (Dandy's World)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/Rourouslab">@Rourouslab</a> is Pony Town's EthoSlab (MCYT)!
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/soapgaz">@soapgaz</a> is Pony Town's Simon Riley (CoD)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/softtoyshark">@softtoyshark</a> is Pony Town's Harvey Dent/Two Face (DC)!
@@ -464,6 +472,8 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/vladzej">@vladzej</a> is Pony Town's Makarov!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/vxgetaics">@vxgetaics</a> is Pony Town's Vegeta (Dragon Ball)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/witherduo">@witherduo</a> is Pony Town's ImpulseSV (MCYT)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/xyzhiyuu">@xyzhiyuu</a> is Pony Town's Diluc Ragnvindr (Genshin Impact)!
 
