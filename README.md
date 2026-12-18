@@ -292,9 +292,13 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/god-of-stories">@god-of-stories</a> is Pony Town's Loki Laufeyson fictionkin!
 
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/gardenofdelight">@gardenofdelight</a> is Pony Town's Eternal Sugar Cookie fictionkin!
+
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/G0reology">@G0reology</a> is Pony Town's Mail Jeevas fictionkin!
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/Xingqiukisser">@Xingqiukisser</a> is Pony Town's Xingqiu fictionkin!
+
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/0SEVN7">@0SEVN7</a> is Pony Town's 007n7 fictionkin!
 
 
 <h2 align="center">
@@ -313,7 +317,7 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/09d1c303-e4e5-4aa0-a5a5-9a0aa87081f3" width="30" alt=""> <a href="https://github.com/Xingqiukisser">@Xingqiukisser</a> is one of Pony Town's friendliest players!
 
-
+<img src="https://github.com/user-attachments/assets/09d1c303-e4e5-4aa0-a5a5-9a0aa87081f3" width="30" alt=""> <a href="https://github.com/gardenofdelight">@gardenofdelight</a> is one of Pony Town's friendliest players!
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt="">
@@ -381,6 +385,9 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/B00SF3R">@B00SF3R</a> is Pony Town's Boosfer (MCYT)!
 
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/casinosdebt">@casinosdebt</a> is Pony Town's Lance (Forsaken)!
+
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/CraigTvcker">@CraigTvcker</a> is Pony Town's Craig Tucker (South Park)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/chIoroform">@chIoroform</a> is Pony Town's Doctor Strange (Marvel)!
@@ -397,6 +404,8 @@ You can contact us and request to have your listing removed.
 
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/god-of-stories">@god-of-stories</a> is Pony Town's Loki Laufeyson (Marvel)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/gardenofdelight">@gardenofdelight</a> is Pony Town's Eternal Sugar Cookie (CRK)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/gummysharks">@gummysharks</a> is Pony Town's Phainon (Honkai: Star Rail)!
 
