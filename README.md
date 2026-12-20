@@ -270,6 +270,11 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/ManicCentipede">@ManicCentipede</a> is Pony Town's Nina Hopkins/Nina TK fictionkin!
 
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/MissingTextuer">@MissingTextuer</a> is Pony Town's Fangsworth fictionkin!
+
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/MxPuzzles">@MxPuzzles</a> is Pony Town's Mr. Puzzles fictionkin!
+
+
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/meichuu">@meichuu</a> is Pony Town's Newt fictionkin!
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/naturalharmoniaa">@naturalharmoniaa</a> is Pony Town's N fictionkin!
@@ -442,6 +447,9 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/meichuu">@meichuu</a> is Pony Town's Newt (The Maze Runner)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/MissingTextuer">@MissingTextuer</a> is Pony Town's Fangsworth (Regretevator)
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/MxPuzzles">@MxPuzzles</a> is Pony Town's Mr. Puzzles (Calling All Villains/SMG4)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/naturalharmoniaa">@naturalharmoniaa</a> is Pony Town's N (Pokémon)!
 
@@ -482,6 +490,7 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/S0CIALLY-AWKWARD">@S0CIALLY-AWKWARD</a> is Pony Town's Lolbit (Five Night's at Freddy's: Sister Location)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/siienthiii">@siienthiii</a> is Pony Town's Mallorina (Roblox Myth)!
 
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/TONEEDEAFF">@TONEEDEAFF</a> is Pony Town's Reaper (Overwatch)!
@@ -495,6 +504,7 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/theemotionalside">@theemotionalside</a> is Pony Town's The Heart (Chonny's Charming Chaos Compendium)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/tqq552000">@tqq552000</a> is Pony Town's Pursuer (Die of Death)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/TheLongLongHoliday">@TheLongLongHoliday</a> is Pony Town's Lt. Commander Data (Star Trek)!
 
