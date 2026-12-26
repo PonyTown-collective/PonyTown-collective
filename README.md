@@ -251,6 +251,13 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/CraigTvcker">@CraigTvcker</a> is Pony Town's Craig Tucker fictionkin!
 
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/courtofgotham">@courtofgotham</a> is Pony Town's Tim Drake fictionkin!
+
+
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/D3V0TION">@D3V0TION</a> is Pony Town's TWO Time fictionkin!
+
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/disorderlyfashion">@disorderlyfashion</a> is Pony Town's Blitzo fictionkin!
+
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/ERIC-T-CARTMAN">@ERIC-T-CARTMAN</a> is Pony Town's Eric T. Cartman fictionkin!
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/endless-cycles">@endless-cycles</a> is Pony Town's Majin Sonic fictionkin!
@@ -311,6 +318,8 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/Xingqiukisser">@Xingqiukisser</a> is Pony Town's Xingqiu fictionkin!
 
+<img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/yurinpd">@yurinpd</a> is Pony Town's Sancho fictionkin!
+
 <img src="https://github.com/user-attachments/assets/c1e27507-c7c6-4ccf-a1d4-a278f944c09e" width="20"> <a href="https://github.com/0SEVN7">@0SEVN7</a> is Pony Town's 007n7 fictionkin!
 
 
@@ -354,6 +363,9 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/DANZNC">@DANZNC</a> and  <a href="https://github.com/fawnwoot">@fawnwoot</a> are one of Pony Town's best couples!
 
+<img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/P1NKIEPROMI2E">@P1NKIEPROMI2E</a> and  <a href="https://github.com/prwttyseal">@prwttyseal</a> are one of Pony Town's best couples!
+
+<img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/WalkingCorps">@WalkingCorps</a> and  <a href="https://github.com/MMmozzarellaA">@MMmozzarellaA</a> are one of Pony Town's best couples!
 
 <h2 align="center">
   <img src="https://github.com/user-attachments/assets/857c4178-62d7-4cd0-8027-a06cfb64acd0" width="30" alt="">
@@ -387,6 +399,10 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/Aspenolia">@Aspenolia</a> is Pony Town's Azurewrath/Aspen (Forsaken)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/andreslopper">@andreslopper</a> is Pony Town's Opera (Mairimashita Iruma-kun)!
+
+
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/AdiosT0reador">@AdiosT0reador</a> is Pony Town's Sua (Zombie Stage)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/antoneIIi">@antoneIIi</a> is Pony Town's Oscar Piastri (F1)! 
@@ -399,8 +415,11 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/B00SF3R">@B00SF3R</a> is Pony Town's Boosfer (MCYT)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/BlossomingBullet">@BlossomingBullet</a> is Pony Town's Jinx (Arcane: League of Legends)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/casinosdebt">@casinosdebt</a> is Pony Town's Lance (Forsaken)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/courtofgotham">@courtofgotham</a> is Pony Town's Gotham City!
 
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/CraigTvcker">@CraigTvcker</a> is Pony Town's Craig Tucker (South Park)!
@@ -411,6 +430,10 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/DucksEatBreads">@DucksEatBreads</a> is Pony Town's John Constantine (DC)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/deanwnchstr">@deanwnchstr</a> is Pony Town's Dean Winchester (Supernatural)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/disorderlyfashion">@disorderlyfashion</a> is Pony Town's Raphael (tmnt 2012)
+
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/DANZNC">@DANZNC</a> is Pony Town's  Travis Rapid (TMIRB)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/ERIC-T-CARTMAN">@ERIC-T-CARTMAN</a> is Pony Town's Eric Cartman (South Park)!
@@ -419,6 +442,7 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/FEMTANYLX">@FEMTANYLX</a> is Pony Town's  Lola (Brawl Stars)!
 
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/fuchsiabardofhope">@fuchsiabardofhope</a> is Pony Town's  Karkat (Homestuck)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/god-of-stories">@god-of-stories</a> is Pony Town's Loki Laufeyson (Marvel)!
 
@@ -446,6 +470,8 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/makotoyukiwoof">@makotoyukiwoof</a> is Pony Town's Robbie Reyes (Marvel)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/meichuu">@meichuu</a> is Pony Town's Newt (The Maze Runner)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/MlSANTHR0PY">@MlSANTHR0PY</a> is Pony Town's Rex (Silver Palace)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/MissingTextuer">@MissingTextuer</a> is Pony Town's Fangsworth (Regretevator)
 
@@ -475,6 +501,8 @@ You can contact us and request to have your listing removed.
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/soapgaz">@soapgaz</a> is Pony Town's Simon Riley (CoD)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/softtoyshark">@softtoyshark</a> is Pony Town's Harvey Dent/Two Face (DC)!
+
+<img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/SouHeroiDoMar">@SouHeroiDoMar</a> is Pony Town's Portugal (Countryhumans/Countryballs)!
 
 <img src="https://github.com/user-attachments/assets/5e1eafb7-e18f-4ede-9038-32d25fda006a" width="20"> <a href="https://github.com/SodanGum">@SodanGum</a> is Pony Town's Cantarella!
 
