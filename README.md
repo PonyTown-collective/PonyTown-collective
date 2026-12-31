@@ -353,8 +353,6 @@ You can contact us and request to have your listing removed.
 
 <img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/T0R4X">@T0R4X</a> and  <a href="https://github.com/Noctiluvancy">@Noctiluvancy</a> are one of Pony Town's best couples!
 
-<img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/antoneIIi">@antoneIIi</a> and  <a href="https://github.com/coldifiedmc">@coldifiedmc</a> are one of Pony Town's best couples!
-
 <img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/B00SF3R">@B00SF3R</a> and  <a href="https://github.com/man0fMetal">@man0fMetal</a> are one of Pony Town's best couples!
 
 <img src="https://github.com/user-attachments/assets/334b7b1f-cf58-4498-8ff5-e8774394a826" width="30" alt=""><a href="https://github.com/UlteriorBrutal">@UlteriorBrutal</a> and  <a href="https://github.com/endless-cycles">@endless-cycles</a> are one of Pony Town's best couples!
